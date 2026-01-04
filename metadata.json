@@ -1,0 +1,5 @@
+{
+  "name": "TG-4",
+  "description": "A professional editor for Telegram channels with built-in Gemini AI for text and image generation, and direct API integration for publishing.",
+  "requestFramePermissions": []
+}
